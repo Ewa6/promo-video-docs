@@ -6,7 +6,7 @@ These are the terms you'll meet while you make a video with the promo video skil
 : How closely a voice take matches the script, shown as a percentage. Claude uses it to time the pictures to the voice. Above 90% is normal. Below 80% usually means the take doesn't match the current script.
 
 **Approval point**
-: One of two moments when Claude stops and waits for your decision: after the storyboard, and after the final videos. See [How a promo video gets made](how-it-works.md#two-approval-points).
+: One of two moments when Claude stops and waits for your decision: after the storyboard, and after the final videos. See [Two approval points](how-it-works.md#two-approval-points).
 
 **Audio tag**
 : A direction for the voice, written in square brackets in the script, such as `[Warm, assured]` or `[short pause]`. Audio tags aren't spoken and don't appear in captions.
@@ -21,7 +21,7 @@ These are the terms you'll meet while you make a video with the promo video skil
 : The report Claude makes after each render. It lists the video's length, loudness, alignment, and any warnings.
 
 **Connector**
-: A tool connected to your Claude session that lets Claude use another service, such as ElevenLabs, on your behalf.
+: A tool connected to Claude that lets Claude use another service, such as ElevenLabs, on your behalf.
 
 **Cue**
 : A word in the script that triggers something on screen, such as a label appearing when the voice says "sticker."
@@ -39,7 +39,7 @@ These are the terms you'll meet while you make a video with the promo video skil
 : The AI voice service that produces the voiceover. The skill uses its Eleven v4 model.
 
 **Guide voice**
-: A robotic placeholder voice that Claude uses for drafts, so you can hear the timing before you record the real voice. It works only on a Mac. On other systems, drafts are silent.
+: A robotic preview voice that Claude uses for drafts, so you can hear the timing before you record the real voice. It works only on a Mac. On other systems, drafts are silent.
 
 **Hero**
 : The main, longest cut, usually 60–90 seconds.

@@ -13,7 +13,7 @@ For each cut, Claude gives you:
 
 ## Review the storyboard
 
-Check each part of the storyboard now, especially the wording.
+Check each part of the storyboard now.
 
 1. Read the script aloud, or listen to the draft. Check that every claim is true and that the tone fits your brand.
 2. Check the sources table. Every claim and number should come from a source you trust.

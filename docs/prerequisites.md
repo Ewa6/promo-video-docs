@@ -47,7 +47,7 @@ These items aren't required, but each one adds something to the video:
 | Item | What it adds | If you don't have it |
 |---|---|---|
 | ffmpeg | A faster, system-wide audio and video tool | Claude uses the copy that comes with the video tools. |
-| A Mac | A robotic preview voice, so you can hear the draft before you pay for a real voice | Drafts are silent and their timing is estimated. |
+| A Mac | A robotic guide voice, so you can hear the draft before you pay for a real voice | Drafts are silent and their timing is estimated. |
 | An ElevenLabs connector in Claude | Claude generates the voice recordings for you | You generate them yourself at elevenlabs.io and send Claude the files. |
 | A demo version of your app that runs on your computer | Real screenshots of your product | Claude recreates the screens from the code instead. |
 | Your own footage or music | Real clips or a music bed under the voice | The video uses animation only, with no music. |

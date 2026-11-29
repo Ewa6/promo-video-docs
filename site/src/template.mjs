@@ -81,8 +81,6 @@ const svgIcon = {
   moon: '<svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>',
   arrow: '<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
   back: '<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>',
-  edit: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4Z"/><path d="m13.5 6.5 4 4"/></svg>',
-  md: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15V9l2.5 3L12 9v6M15.5 9v6m0 0-2-2m2 2 2-2"/></svg>',
   clock: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
 };
 
@@ -261,8 +259,8 @@ export function homeBody(ctx) {
     <ol class="cards cards-4">${start.pages.map((p, i) => card(p.file, i + 1)).join('')}</ol>
   </section>
 
-  <section class="home-section" aria-labelledby="make-title">
-    <div class="section-head"><h2 id="make-title">${esc(make.title)}</h2><span class="line" aria-hidden="true"></span></div>
+  <section class="home-section" aria-labelledby="make-and-change-videos">
+    <div class="section-head"><h2 id="make-and-change-videos">${esc(make.title)}</h2><span class="line" aria-hidden="true"></span></div>
     <ul class="cards cards-2">${make.pages.map((p) => card(p.file)).join('')}</ul>
   </section>
 

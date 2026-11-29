@@ -15,7 +15,7 @@ A *cut* is one version of the video, with its own length and shape. In the inter
 | 15-second cut | About 15 seconds | Landscape | On | Stories, event loops |
 | 15-second vertical cut | About 15 seconds | Vertical (phone) | On | Phone-first feeds |
 
-You can choose fewer cuts, or other lengths and shapes. You can also add a cut later, for example a vertical version of a finished video. For details, see [Change a finished video](how-to/change-a-video.md).
+You can choose fewer cuts, or other lengths and shapes. You can also add a cut later, for example a vertical copy of a finished cut. For details, see [Change a finished video](how-to/change-a-video.md).
 
 Each cut is an MP4 video file with:
 

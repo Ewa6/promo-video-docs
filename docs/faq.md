@@ -1,6 +1,6 @@
 # FAQ
 
-Quick answers to common questions about the promo video skill. For step-by-step instructions, see the [how-to guides](README.md#make-and-change-videos). For errors, see [Troubleshooting](troubleshooting.md).
+Quick answers to common questions about the promo video skill. For step-by-step instructions, see [Make and change videos](README.md#make-and-change-videos). For errors, see [Troubleshooting](troubleshooting.md).
 
 ## Before you start
 
@@ -24,7 +24,7 @@ The skill itself is free. You might pay for:
 
 Yes. A full video has been made with the skill on Windows 11. Two things work differently there:
 
-- The robotic preview voice works only on a Mac. On Windows, drafts are silent and their timing is estimated.
+- The robotic guide voice works only on a Mac. On Windows, drafts are silent and their timing is estimated.
 - The final check makes single pictures instead of one contact sheet, unless you install the full ffmpeg (a video tool) yourself. Claude looks at the single pictures instead.
 
 You don't need Make on Windows: the speech-timing tool is downloaded ready-made.
@@ -37,7 +37,7 @@ Yes. Tell Claude the language of the voice. Claude writes it in the project, and
 
 ### Do I need to give Claude my ElevenLabs API key?
 
-No. Claude never asks for an API key. You either generate the takes yourself at elevenlabs.io, or Claude uses an ElevenLabs connector that's already connected to your Claude session.
+No. Claude never asks for an API key. You either generate the takes yourself at elevenlabs.io, or Claude uses an ElevenLabs connector that's already connected to Claude.
 
 ### Can I use my own voice?
 
@@ -62,7 +62,7 @@ The recording no longer matches the script, so you need a new take for that cut.
 
 ### Where are my videos saved?
 
-In the `out` folder of the video project. The project is in `marketing/promo-video` inside your product's folder, unless you chose another place. For a full list of files, see [Find your files](how-to/continue-or-save-a-project.md#find-your-files).
+In the `out` folder of the video project. The project is in `marketing/promo-video` inside your product's folder, unless you chose another place. For a full list of files, see [Find your files](how-to/save-and-resume-a-project.md#find-your-files).
 
 ### What's the difference between the hero video and the other cuts?
 

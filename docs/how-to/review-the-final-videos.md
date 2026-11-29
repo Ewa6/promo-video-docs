@@ -30,7 +30,7 @@ When you finish your review, reply to Claude. You can ask for changes as many ti
 
 ## Result
 
-When you approve, the videos are finished. Claude updates the project notes and offers to save the project. For details, see [Save and resume a project](continue-or-save-a-project.md).
+When you approve, the videos are finished. Claude updates the project notes and offers to save the project. For details, see [Save and resume a project](save-and-resume-a-project.md).
 
 > [!IMPORTANT]
 > Before you publish, make sure you have the licenses you need: Remotion (for companies with more than three people), a paid ElevenLabs plan (for commercial use), and any music or footage. For details, see [Permissions and licenses](../prerequisites.md#permissions-and-licenses).
