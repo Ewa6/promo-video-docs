@@ -23,7 +23,7 @@ If you're new, read these pages in order:
 - [Review and approve the final videos](how-to/review-the-final-videos.md)
 - [Change a finished video](how-to/change-a-video.md)
 - [Add screenshots, footage, or music](how-to/add-screenshots-footage-music.md)
-- [Continue or save a project](how-to/continue-or-save-a-project.md)
+- [Save and resume a project](how-to/continue-or-save-a-project.md)
 
 ## Get help
 

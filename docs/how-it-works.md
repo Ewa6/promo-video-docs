@@ -4,6 +4,8 @@ When you ask for a promo video, Claude follows the same stages every time. This 
 
 ## The stages at a glance
 
+Each stage has a part for Claude and a part for you:
+
 | Stage | What Claude does | What you do |
 |---|---|---|
 | 1. Interview | Reads your code and website, then asks about anything it can't find. | Answer the questions. |

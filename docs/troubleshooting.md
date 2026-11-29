@@ -36,7 +36,7 @@ Claude fixes most problems by itself and tells you only about the ones that need
 
 **Solution:** Choose one of these options:
 
-- If it's an earlier promo video project, ask Claude to continue it. For details, see [Continue a project](how-to/continue-or-save-a-project.md#continue-a-project).
+- If it's an earlier promo video project, ask Claude to continue it. For details, see [Resume a project](how-to/continue-or-save-a-project.md#resume-a-project).
 - If it's something else, tell Claude to use a different folder name.
 
 ### The speech-timing tool doesn't build

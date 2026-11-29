@@ -42,6 +42,8 @@ The first time Claude prepares a project, it downloads the video tools and a spe
 
 ## Optional
 
+These items aren't required, but each one adds something to the video:
+
 | Item | What it adds | If you don't have it |
 |---|---|---|
 | ffmpeg | A faster, system-wide audio and video tool | Claude uses the copy that comes with the video tools. |
