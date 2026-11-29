@@ -46,11 +46,7 @@ Repeat these steps for each cut that has its own recording. A vertical copy of a
 3. Generate three or four takes. Each take sounds a little different.
 4. Listen to each take. Avoid any take that reads a direction aloud, such as saying "warm, assured," or that mispronounces your product name.
 5. Download your favorite take as an MP3 file. If you can't choose, download several and let Claude pick the one that best matches the script.
-6. Tell Claude which cut the file is for and where it is, for example:
-
-   ```text
-   The take for the 30-second cut is in ~/Downloads/cut30-take2.mp3
-   ```
+6. Tell Claude which cut the file is for and where it is, for example, "The take for the 30-second cut is in ~/Downloads/cut30-take2.mp3."
 
 ## Connect ElevenLabs to Claude (optional)
 

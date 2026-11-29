@@ -53,12 +53,7 @@ For each cut, Claude gives you the script text and the voice settings to use.
 4. Set the voice settings to the values Claude gives you.
 5. Paste the whole script for one cut into the text box, in one piece.
 6. Generate three or four versions, and download the one you like best as an MP3 file.
-7. Tell Claude where the file is, for example:
-
-   ```text
-   The take for the hero cut is in ~/Downloads/hero-take.mp3
-   ```
-
+7. Tell Claude where the file is, for example, "The take for the hero cut is in ~/Downloads/hero-take.mp3."
 8. Repeat steps 5–7 for each cut.
 
 For more detail, see [Create the voiceover](how-to/create-the-voiceover.md).
@@ -78,7 +73,7 @@ When you approve, you have:
 - A storyboard image for each cut.
 - An updated `brief.md` file that records what was made.
 
-Claude then offers to save the project. For details, see [Continue or save a project](how-to/continue-or-save-a-project.md).
+Claude then offers to save the project. For details, see [Save and resume a project](how-to/continue-or-save-a-project.md).
 
 ## Next steps
 

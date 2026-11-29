@@ -60,7 +60,7 @@ Claude also checks whether it can generate the recordings for you through a conn
 
 You can skip this part. Claude can make a complete video without it.
 
-- **A demo version of your app that runs on your computer.** By default, Claude doesn't run your app. It reads your code and redraws your screens with invented data. If your app runs on your computer, Claude can take real screenshots of it instead. Use demo data only, never real customer data.
+- **A demo version of your app that runs on your computer.** By default, Claude doesn't run your app. It reads your code and recreates your screens with invented data. If your app runs on your computer, Claude can take real screenshots of it instead. Use demo data only, never real customer data.
 - **Footage or music** that you have a license to use.
 
 For details, see [Add screenshots, footage, or music](add-screenshots-footage-music.md).
