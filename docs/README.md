@@ -1,6 +1,6 @@
 # Promo video skill documentation
 
-The promo video skill helps Claude turn your software product into short, narrated marketing videos. You answer a few questions, approve a storyboard, record a voiceover (for example, with ElevenLabs), and receive finished MP4 videos.
+The promo video skill helps Claude turn your software product into short, narrated marketing videos. You answer a few questions, approve a storyboard, record a voiceover with ElevenLabs, and receive finished MP4 videos.
 
 > [!NOTE]
 > The skill isn't public. To use it, contact [Ewa Jabłońska](https://www.linkedin.com/in/ejablonska/) or [Krzysztof Jabłoński](https://www.linkedin.com/in/krzysztof-jab%C5%82o%C5%84ski/) on LinkedIn.
@@ -23,7 +23,7 @@ If you're new, read these pages in order:
 - [Review and approve the final videos](how-to/review-the-final-videos.md)
 - [Change a finished video](how-to/change-a-video.md)
 - [Add screenshots, footage, or music](how-to/add-screenshots-footage-music.md)
-- [Save and resume a project](how-to/continue-or-save-a-project.md)
+- [Save and resume a project](how-to/save-and-resume-a-project.md)
 
 ## Get help
 

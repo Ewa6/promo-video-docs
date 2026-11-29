@@ -45,7 +45,7 @@ Ask Claude Code to install the skill files in the place you chose.
 
 Before you make your first video, make sure that Claude Code can find the skill.
 
-1. If Claude Code is open, start a new session so it loads the skill.
+1. If Claude Code is open, close it and open it again, so it loads the skill.
 2. Open Claude Code in your product's folder.
 3. Type `/` and look for **promo-video** in the list.
 

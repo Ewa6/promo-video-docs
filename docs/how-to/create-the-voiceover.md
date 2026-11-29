@@ -42,7 +42,7 @@ You do this once, before the first cut.
 Repeat these steps for each cut that has its own recording. A vertical copy of a cut uses the same recording as the original, so it doesn't need its own take.
 
 1. Copy the script that Claude gives you for the cut. It appears in a box, ready to paste.
-2. Paste the whole script for the cut into the text box. Generate it in one piece, not paragraph by paragraph, so the voice stays consistent.
+2. Paste the whole script for the cut into the text box, in one piece, not paragraph by paragraph, so the voice stays consistent.
 3. Generate three or four takes. Each take sounds a little different.
 4. Listen to each take. Avoid any take that reads a direction aloud, such as saying "warm, assured," or that mispronounces your product name.
 5. Download your favorite take as an MP3 file. If you can't choose, download several and let Claude pick the one that best matches the script.
@@ -50,7 +50,7 @@ Repeat these steps for each cut that has its own recording. A vertical copy of a
 
 ## Connect ElevenLabs to Claude (optional)
 
-With a connector, Claude can generate the takes for you. You set it up once, and you don't need an API key.
+With a connector, Claude can generate the takes for you. You set it up once.
 
 1. In Claude, select your account icon in the lower-left corner, and then select **Settings**.
 2. Select **Customize**, and then open the **Connectors** tab.
@@ -66,11 +66,16 @@ The takes use the credits of your ElevenLabs account. On Team and Enterprise pla
 
 ## Generate the takes through a connector
 
-If your Claude session has an ElevenLabs connector, Claude can generate the takes for you. You choose the voice and listen to the result.
+If Claude has an ElevenLabs connector, Claude can generate the takes for you. You choose the voice and listen to the result.
 
-1. Tell Claude which voice to use, or ask Claude to find one that matches your description.
-2. Claude generates three or four takes for each cut and picks the best match. Alternatively, Claude plays the takes for you, and you choose one.
-3. Sometimes Claude can't save the audio as a file. In that case, Claude asks you to download the take you chose. Then tell Claude where the file is.
+1. Tell Claude which voice to use, or ask Claude to suggest voices that match your description, and then choose one.
+
+   Claude generates three or four takes for each cut and picks the best match.
+
+   Alternatively, Claude plays the takes for you, and you choose one.
+2. If Claude asks you to download the take you chose, download it, and then tell Claude where the file is.
+
+   Claude asks this only when it can't save the audio as a file.
 
 If the connector fails or can't use the Eleven v4 model, Claude tells you and switches to the by-hand route.
 

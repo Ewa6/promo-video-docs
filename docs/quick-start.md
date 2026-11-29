@@ -73,7 +73,7 @@ When you approve, you have:
 - A storyboard image for each cut.
 - An updated `brief.md` file that records what was made.
 
-Claude then offers to save the project. For details, see [Save and resume a project](how-to/continue-or-save-a-project.md).
+Claude then offers to save the project. For details, see [Save and resume a project](how-to/save-and-resume-a-project.md).
 
 ## Next steps
 

@@ -17,11 +17,10 @@ Your app is in the video even without screenshots: Claude recreates your screens
 
 1. Start the demo version of your app on your computer, or tell Claude how to start it.
 2. Tell Claude which two to four screens matter most, for example, "the board editor, the reward settings, and the print preview."
-3. Claude captures each screen at 1600 × 1000 pixels and adds it to the matching scene, with zooms and labels timed to the voice.
+
+   Claude captures each screen at 1600 × 1000 pixels and adds it to the matching scene, with zooms and labels timed to the voice.
 
    Alternatively, you can take the screenshots yourself and send them to Claude. Use the same size, 1600 × 1000 pixels.
-
-**Result:** The product scenes show exact screenshots of your app.
 
 ## Add your own footage
 
@@ -29,8 +28,8 @@ Use this to replace a scene's animation with a real clip, for example a screen r
 
 1. Tell Claude where the clip is, and which scene it should replace, for example, "Use ~/Videos/dashboard-demo.mp4 instead of the dashboard scene."
 2. Tell Claude what kind of clip it is:
-   - A **screen recording**, which Claude frames on your brand background.
-   - A **full-screen clip**, which fills the whole picture.
+   - **Screen recording:** Claude frames it on your brand background.
+   - **Full-screen clip:** It fills the whole picture.
 3. If the clip has a slow start, tell Claude how many seconds to skip.
 
 **Result:** The clip plays in that scene's place, in time with the voice. The voice recording doesn't change.
@@ -40,10 +39,9 @@ Use this to replace a scene's animation with a real clip, for example a screen r
 A music bed makes the video feel more finished. Claude keeps it quiet, so the voice stays clear.
 
 1. Tell Claude where the music file is, and confirm that you have a license for it.
-2. Claude places the music well below the voice and fades it out at the end.
-3. Review the result. If the music is too loud or too quiet, tell Claude.
 
-**Result:** The music plays under the voice and fades out over the closing logo.
+   Claude places the music well below the voice and fades it out over the closing logo.
+2. Review the result. If the music is too loud or too quiet, tell Claude.
 
 ## Related topics
 

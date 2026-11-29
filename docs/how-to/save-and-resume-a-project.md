@@ -13,7 +13,7 @@ Saving keeps the script, scenes, settings, and your voice takes, so anyone with 
 
 ## Find your files
 
-The project folder is `marketing/promo-video` inside your product's folder, unless you chose another place in the interview.
+The project folder is `marketing/promo-video` inside your product's folder, unless you chose another place in the interview. This table shows where each file is in the project folder:
 
 | What | Where in the project folder |
 |---|---|

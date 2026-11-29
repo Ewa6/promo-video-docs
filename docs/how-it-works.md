@@ -10,11 +10,11 @@ Each stage has a part for Claude and a part for you:
 |---|---|---|
 | 1. Interview | Reads your code and website, then asks about anything it can't find. | Answer the questions. |
 | 2. Research | Studies the product: its screens, wording, colors, logos, and claims. | Nothing. |
-| 3. Set up | Creates the video project and applies your brand. | Nothing. |
+| 3. Setup | Creates the video project and applies your brand. | Nothing. |
 | 4. Script and storyboard | Writes the voiceover script, builds the scenes, and makes a draft video. | Approve the storyboard (approval 1). |
 | 5. Voiceover | Prepares the text and voice settings for ElevenLabs. | Generate the voice recordings, or let a connected ElevenLabs tool do it. |
 | 6. Final videos | Times the video to your recording, renders full-quality videos, and checks them. | Approve the final videos (approval 2). |
-| 7. Wrap up | Updates the project notes. Offers to save the project. | Decide whether to save the project. |
+| 7. Wrap-up | Updates the project notes. Offers to save the project. | Decide whether to save the project. |
 
 ## Two approval points
 
@@ -39,7 +39,7 @@ You can open either file to check what Claude has recorded. For where the videos
 Most of the video is made of *scenes*: short animated shots, each tied to one line of the voiceover. There are two kinds:
 
 - **Library scenes** are ready-made shots, such as a headline, a list of features, or a logo. They're quick to fill in but look similar for every product.
-- **Custom scenes** are built for your product. They show the world your customers work in and recreate your real product screens.
+- **Custom scenes** are built for your product. They show the world your customers live in and recreate your real product screens.
 
 The main video always includes at least three custom scenes: one that sets the scene in your customers' world, and at least two of your product's screens. This rule keeps the video from looking generic.
 

@@ -16,9 +16,9 @@ Claude fixes most problems by itself and tells you only about the ones that need
 
 **Solution:**
 
-1. Check that the folder exists. For a personal installation, it's `~/.claude/skills/promo-video`. For a single product, it's `.claude/skills/promo-video` inside the product's folder.
-2. Check that the folder contains a file named `SKILL.md`. If the file is one level deeper, for example in `promo-video/promo-video/SKILL.md`, move the inner folder up one level.
-3. Start a new Claude Code session.
+1. Ask Claude to check that the skill folder exists. For a personal installation, it's `~/.claude/skills/promo-video`. For a single product, it's `.claude/skills/promo-video` inside the product's folder.
+2. Ask Claude to check that `SKILL.md` is directly in that folder, not one level deeper, for example in `promo-video/promo-video/SKILL.md`.
+3. Close Claude Code and open it again.
 
 ### Your version of Node.js is too old
 
@@ -26,7 +26,7 @@ Claude fixes most problems by itself and tells you only about the ones that need
 
 **Likely cause:** Your computer has an older version of Node.js.
 
-**Solution:** Install the current version from [nodejs.org](https://nodejs.org), and then ask Claude to try again.
+**Solution:** Ask Claude to update Node.js to the current version, and then to try again.
 
 ### The project folder already exists
 
@@ -36,7 +36,7 @@ Claude fixes most problems by itself and tells you only about the ones that need
 
 **Solution:** Choose one of these options:
 
-- If it's an earlier promo video project, ask Claude to continue it. For details, see [Resume a project](how-to/continue-or-save-a-project.md#resume-a-project).
+- If it's an earlier promo video project, ask Claude to continue it. For details, see [Resume a project](how-to/save-and-resume-a-project.md#resume-a-project).
 - If it's something else, tell Claude to use a different folder name.
 
 ### The speech-timing tool doesn't build
@@ -58,7 +58,7 @@ Until it's fixed, Claude can keep working with estimated timing, so you can stil
 
 **Problem:** The draft video is silent, or Claude says that the guide voice works only on a Mac.
 
-**Likely cause:** The robotic preview voice works only on a Mac. On other computers, drafts are silent and their timing is estimated.
+**Likely cause:** The guide voice works only on a Mac. On other systems, drafts are silent and their timing is estimated.
 
 **Solution:** No action is needed. Review the draft for its pictures and order. The final video uses your real voice recording.
 
@@ -95,9 +95,9 @@ Until it's fixed, Claude can keep working with estimated timing, so you can stil
 
 **Solution:** Ask Claude to import the take again. You don't need a new recording.
 
-### The final video still has the robotic voice
+### The final video still has the guide voice
 
-**Problem:** The final video uses the robotic guide voice, or Claude says that a cut has no real voice recording yet.
+**Problem:** The final video uses the guide voice, or Claude says that a cut has no real voice recording yet.
 
 **Likely cause:** Claude doesn't have a real ElevenLabs take for that cut yet.
 
@@ -127,7 +127,7 @@ Until it's fixed, Claude can keep working with estimated timing, so you can stil
 
 **Likely cause:** The timing was made before the pause was added, or the take has no natural pause in that place.
 
-**Solution:** Ask Claude to re-time that cut to its voice. If the problem stays, generate a new take with a clearer pause at that point.
+**Solution:** Ask Claude to adjust the timing of that cut to its voice. If the problem stays, generate a new take with a clearer pause at that point.
 
 ### Text overlaps or is cut off
 
@@ -137,7 +137,7 @@ Until it's fixed, Claude can keep working with estimated timing, so you can stil
 
 **Solution:** Tell Claude which scene it is. Claude shortens the on-screen text, usually to two to six words, or shows fewer items.
 
-### The video stops with an error about timings
+### Claude says that a cut isn't timed to its voice
 
 **Problem:** Claude says that a cut isn't timed to its voice yet, or that it skipped a cut for this reason.
 
@@ -160,7 +160,7 @@ Until it's fixed, Claude can keep working with estimated timing, so you can stil
 
 ### The product name is spelled wrong in the captions
 
-**Problem:** The captions show the product name differently from how you write it, for example "Kora" instead of "KORA."
+**Problem:** The captions show the product name differently from how you write it, for example, "Kora" instead of "KORA."
 
 **Likely cause:** To make the voice say the name as one word, Claude wrote it in the script the way it sounds. The captions follow the script.
 

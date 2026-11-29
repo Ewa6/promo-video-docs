@@ -4,7 +4,6 @@
 export const SITE = {
   name: 'Promo video skill',
   repo: 'https://github.com/Ewa6/promo-video-docs',
-  editBase: 'https://github.com/Ewa6/promo-video-docs/blob/main/docs/',
   author: 'Ewa Jabłońska',
   portfolio: 'https://www.technical-writing.net',
   // Docs files that are deliberately not published.
@@ -26,7 +25,7 @@ export const NAV = [
       'how-to/review-the-final-videos.md',
       'how-to/change-a-video.md',
       'how-to/add-screenshots-footage-music.md',
-      'how-to/continue-or-save-a-project.md',
+      'how-to/save-and-resume-a-project.md',
     ],
   },
   {
@@ -40,9 +39,9 @@ export const NAV = [
 export const PIPELINE = [
   { label: 'Interview' },
   { label: 'Research' },
-  { label: 'Set up' },
+  { label: 'Setup' },
   { label: 'Storyboard', you: true, link: 'how-to/review-the-storyboard.html' },
   { label: 'Voiceover', link: 'how-to/create-the-voiceover.html' },
   { label: 'Final videos', you: true, link: 'how-to/review-the-final-videos.html' },
-  { label: 'Wrap up' },
+  { label: 'Wrap-up' },
 ];
